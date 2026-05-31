@@ -1,0 +1,47 @@
+Here is a question. There may also be several sub-questions and answers, several documents, and some thinking and analysis. This additional information may not necessarily be correct or relevant to the question.
+Please generate up to three search queries that can be used to retrieve information to answer the question.
+
+Example 1
+Question 1: Answer the question by choosing one of the options (A, B, C, D).\nQuestion: A patient is on warfarin therapy. All of the following drugs increase the risk of bleeding with warfarin except?\nOptions:\nA. Isoniazid\nB. Amiodarone\nC. Carbamazepine\nD. Cimetidine
+
+Document 1.1: Warfarin is an oral anticoagulant that inhibits vitamin K–dependent clotting factor synthesis in the liver. It is metabolized primarily by hepatic cytochrome P450 enzymes (especially CYP2C9). Many drugs can alter warfarin’s anticoagulant effect by inhibiting or inducing these enzymes.\n\nDrugs that inhibit warfarin metabolism (eg, amiodarone, cimetidine, many azole antifungals, metronidazole, trimethoprim-sulfamethoxazole) slow the clearance of warfarin, leading to higher plasma levels, elevated INR, and an increased risk of bleeding. In such cases, warfarin doses often need to be reduced and INR monitored more frequently.\n\nBy contrast, drugs that induce hepatic enzymes (eg, carbamazepine, rifampin, barbiturates, some antiepileptics, St John’s wort) increase the metabolism of warfarin, lower its plasma concentration, and can reduce its anticoagulant effect. This may decrease INR and increase the risk of thrombosis rather than bleeding, necessitating higher warfarin doses.
+
+Document 1.2: Isoniazid, an antitubercular agent, can interact with several medications by inhibiting hepatic metabolizing enzymes and altering vitamin B6 and vitamin K status. In patients on warfarin, isoniazid has been associated with increased anticoagulant effect and higher bleeding risk, often requiring empiric warfarin dose reduction and close INR monitoring.\n\nAmiodarone is a class III antiarrhythmic that strongly inhibits multiple cytochrome P450 enzymes (including CYP2C9) and P-glycoprotein. Co-administration with warfarin typically leads to a marked increase in INR and bleeding risk if warfarin dose is not adjusted.\n\nCimetidine, an H2-receptor antagonist used for peptic ulcer disease, is also a notable cytochrome P450 inhibitor. When combined with warfarin, cimetidine can reduce warfarin clearance and increase its anticoagulant effect. In contrast, carbamazepine is a classic enzyme inducer that decreases the anticoagulant effect of warfarin rather than increasing bleeding risk.
+
+Subquestion 1.1: How does inhibition versus induction of hepatic cytochrome P450 enzymes affect warfarin’s anticoagulant effect and the patient’s bleeding risk?
+Answer for Subquestion 1.1: Warfarin’s anticoagulant effect depends on its plasma concentration, which is determined by hepatic P450 metabolism. Inhibition of these enzymes slows warfarin clearance, increases its plasma level, raises the INR, and thus increases bleeding risk. Induction of these enzymes accelerates warfarin metabolism, lowers plasma levels, reduces the INR, and therefore decreases anticoagulant effect, predisposing to thrombosis rather than bleeding.
+
+Subquestion 1.2: Among isoniazid, amiodarone, carbamazepine, and cimetidine, which drug is best known as a hepatic enzyme inducer that tends to reduce warfarin’s effect instead of increasing bleeding risk?
+Answer for Subquestion 1.2: Carbamazepine is a potent hepatic enzyme inducer. When given with warfarin, it enhances warfarin metabolism and typically lowers the INR, decreasing anticoagulant effect and not increasing bleeding risk. The other listed drugs (isoniazid, amiodarone, cimetidine) act mainly as enzyme inhibitors and can increase warfarin levels and bleeding risk.
+
+Response:
+Query 1.1: warfarin drug interactions CYP450 inhibitors vs inducers amiodarone cimetidine isoniazid carbamazepine bleeding risk
+Query 1.2: which drugs increase bleeding with warfarin and which decrease effect carbamazepine rifampin enzyme inducer
+Query 1.3: warfarin metabolism CYP2C9 interaction table enzyme inhibitors amiodarone cimetidine isoniazid carbamazepine
+
+Example 2
+Question 2: Answer the question by choosing one of the options (A, B, C, D).\nQuestion: A study was conducted to find average intra-ocular pressure. IOP was measured in 400 people and the mean was found to be 25 mm Hg with a standard deviation of 10 mm Hg. What is the range in which IOP of 95% of the population would be lying, based on this sample?\nOptions:\nA. 22-28 mm Hg\nB. 20-30 mm Hg\nC. 24-26 mm Hg\nD. 23-27 mm Hg
+
+Document 2.1: For a large random sample, the sample mean (x̄) of a quantitative variable such as intraocular pressure (IOP) is approximately normally distributed around the true population mean (μ) with standard error SE = s/√n, where s is the sample standard deviation and n is the sample size.\n\nA 95% confidence interval (CI) for the population mean is commonly approximated as:\n\n95% CI ≈ x̄ ± 1.96 × (s/√n)\n\nWhen n is large (eg, n ≥ 30), the t distribution closely approximates the normal distribution, and using 1.96 is typically acceptable. In this example, with n = 400 and s = 10 mm Hg, the standard error is 10/√400 = 10/20 = 0.5 mm Hg. Thus, the 95% CI for the mean IOP would be approximately 25 ± 1.96 × 0.5 ≈ 25 ± 1 mm Hg, or roughly 24–26 mm Hg, which can guide the choice among the answer options.
+
+Subquestion 2.1: For a sample of 400 individuals with mean IOP 25 mm Hg and standard deviation 10 mm Hg, what is the standard error of the mean and the approximate 95% confidence interval for the population mean IOP?
+Answer for Subquestion 2.1: The standard error of the mean is SE = s/√n = 10/√400 = 10/20 = 0.5 mm Hg. Using the large-sample 95% CI formula x̄ ± 1.96 × SE, the interval is approximately 25 ± 1.96 × 0.5 ≈ 25 ± 1 ≈ 24–26 mm Hg. Therefore, among the given choices, the interval closest to this CI is 24–26 mm Hg.
+
+Response:
+Query 2.1: 95 percent confidence interval formula mean x bar plus minus 1.96 standard error sample size 400 sd 10
+Query 2.2: intraocular pressure study mean 25 sd 10 n 400 calculate 95 percent CI for population mean
+Query 2.3: standard error of mean example sd 10 n 400 confidence interval interpretation
+
+Example 3
+Question 3: Answer the question by choosing one of the options (A, B, C, D).\nQuestion: Mosaic pattern of bone is seen in radiographic features of:\nOptions:\nA. Fibrous dysplasia\nB. Paget's disease\nC. Osteopetrosis\nD. Osteogenesis imperfecta
+
+Question Analysis: The phrase “mosaic pattern of bone” refers to irregular, jumbled lamellar bone with thickened, disorganized trabeculae separated by prominent cement lines. In classic pathology teaching, this pattern is strongly associated with Paget’s disease of bone (osteitis deformans), which is characterized by increased bone turnover with a chaotic combination of osteoclastic resorption and osteoblastic bone formation.\n\nRadiologically, Paget’s disease often shows a mixture of lytic and sclerotic changes, bone enlargement, cortical thickening, and coarse trabeculation, especially in the pelvis, spine, and skull. These changes correspond to the underlying “mosaic” histologic pattern.\n\nFibrous dysplasia more typically presents with a “ground-glass” appearance on imaging rather than a mosaic pattern. Osteopetrosis shows generalized bone sclerosis with a “bone-in-bone” or “marble bone” appearance. Osteogenesis imperfecta is associated with osteopenia, multiple fractures, and sometimes wormian bones in the skull, but not the classic mosaic pattern. Therefore, among the options, Paget’s disease is the condition most closely linked to a mosaic pattern of bone.
+
+Response:
+Query 3.1: mosaic pattern of bone radiology histology paget disease characteristic feature
+Query 3.2: imaging features compare paget disease fibrous dysplasia osteopetrosis osteogenesis imperfecta mosaic vs ground glass vs bone in bone
+Query 3.3: paget disease of bone radiographic findings coarse trabeculae cortical thickening skull pelvis spine
+
+Now it's your turn to handle.
+{context}
+Response:

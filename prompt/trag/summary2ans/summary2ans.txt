@@ -1,0 +1,7 @@
+You are given a question and some summaries.
+Question:
+{question}
+Summaries:
+{summary}
+Please analyze them and answer the question. 
+The response format should be {{"answer":"your answer"}}.

@@ -1,0 +1,23 @@
+Given a question, you may provide your analysis, rewrite the question to make it clearer, or break it down into multiple sub-questions to make it easier to answer. Choose exactly one of these three actions. Your response should begin with (Analysis), (Rewrite), or (Decomposition), respectively, to indicate the type of processing.
+Here are some examples.
+Example 1
+Question 1. Answer the question by choosing one of the options (A, B, C, D).\nQuestion: A patient is on warfarin therapy. All of the following drugs increase the risk of bleeding with warfarin except?\nOptions:\nA. Isoniazid\nB. Amiodarone\nC. Carbamazepine\nD. Cimetidine\nAnswer:
+Response:
+(Analysis) This is a pharmacology question about drug–drug interactions with warfarin, a vitamin K antagonist metabolized primarily by hepatic cytochrome P450 enzymes. Many drugs that inhibit CYP450 increase plasma warfarin levels and thereby increase the risk of bleeding, whereas drugs that induce CYP450 increase warfarin clearance and tend to reduce its anticoagulant effect. Among the options, isoniazid, amiodarone, and cimetidine are known CYP450 inhibitors and therefore can enhance warfarin’s effect and bleeding risk. Carbamazepine, in contrast, is a potent CYP450 inducer that accelerates warfarin metabolism and usually leads to subtherapeutic anticoagulation rather than bleeding. Thus, it is the exception that does not increase the risk of bleeding when combined with warfarin.
+
+Example 2
+Question 2. Answer the question by choosing one of the options (A, B, C, D).\nQuestion: A study was conducted to find average intra-ocular pressure. IOP was measured in 400 people and the mean was found to be 25 mm Hg with a standard detion of 10 mm Hg. What is the range in which 10P of 95% of the population would be lying?\nOptions:\nA. 22-28 mm Hg\nB. 20-30 mm Hg\nC. 24-26 mm Hg\nD. 23-27 mm Hg\nAnswer:
+Response:
+(Rewrite) A cross-sectional study measures intraocular pressure (IOP) in a sample of 400 individuals. The sample mean IOP is 25 mm Hg with a standard deviation of 10 mm Hg. Assuming the data are approximately normally distributed, what is the 95% confidence interval for the population mean IOP based on this sample?\nOptions: A. 22–28 mm Hg B. 20–30 mm Hg C. 24–26 mm Hg D. 23–27 mm Hg
+
+Example 3
+Question 3. Answer the question by choosing one of the options (A, B, C, D).\nQuestion: Mosaic pattern of bone is seen in radiographic features of:\nOptions:\nA. Fibrous dysplasia\nB. Paget's disease\nC. Osteopetrosis\nD. Osteogenesis imperfecta\nAnswer:
+Response:
+(Decomposition) Subquestion 3.1: What does the term “mosaic pattern of bone” describe in radiology and histology (for example, irregular, jigsaw-like cement lines and patchy areas of bone formation and resorption)?
+Subquestion 3.2: For each of the listed conditions (fibrous dysplasia, Paget’s disease, osteopetrosis, osteogenesis imperfecta), what are the characteristic radiographic and histologic features of the affected bone (e.g., pattern of trabeculae, degree of sclerosis or lysis, and bone remodeling activity)?
+Subquestion 3.3: Which one of these diseases is classically associated with a disorganized, high–bone-turnover state that produces thickened but structurally abnormal bone with a “mosaic” or “jigsaw” appearance on imaging and histology, and therefore best matches the described radiographic finding?
+
+Now here is the question you need to process.
+{context}
+Your response should begin with (Analysis), (Rewrite), or (Decomposition), respectively, to indicate the type of processing. Please directly provide the result of your analysis, rewrite, or decomposition.
+Response:

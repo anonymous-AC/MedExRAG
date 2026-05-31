@@ -1,0 +1,40 @@
+You will be given several questions, some of which already have answers. You may also be provided with some documents, which may or may not be related to the questions. The existing answers may be correct or incorrect. For each question, if you know the answer, then answer it; otherwise, leave it unanswered. If you are certain that an existing answer is wrong and you know the correct answer, you may provide a new answer to that question.
+Here are some examples.
+Example 1
+Question 1: Do all proteins start with methionine?\nOptions:\nA. yes\nB. no
+Document 1.1: During translation, ribosomes generally initiate protein synthesis at an AUG start codon on the mRNA. In eukaryotes, AUG encodes methionine, whereas in bacteria it encodes N-formylmethionine. A specialized initiator tRNA delivers this first methionine (or fMet) to the P site of the ribosome, so the nascent polypeptide chain is typically initiated with this residue at the N-terminus.
+Document 1.2: After the polypeptide emerges from the ribosome, it often undergoes cotranslational or post-translational processing. A common modification is cleavage of the initial N-terminal methionine by aminopeptidases, so the mature protein may start with another amino acid such as alanine or serine. In some cases, translation can also begin from non-AUG codons, which insert a different amino acid at the first position. Therefore, although translation initiation frequently uses methionine, not all mature proteins literally “start with methionine” in their final sequence.
+Document 1.3: Cellulose is a linear polysaccharide composed of β(1→4)-linked glucose units that forms the structural framework of plant cell walls. Humans lack cellulases and therefore cannot digest cellulose, but many microorganisms can hydrolyze it to glucose, which then enters central metabolic pathways.
+Subquestion 1.1: According to Documents 1.1 and 1.2, which amino acid is typically incorporated first during translation, and how can the N-terminus of the mature protein differ from this initial residue?
+Answer for Subquestion 1.1: Translation typically initiates at an AUG codon that inserts methionine (or formylmethionine in bacteria) as the first residue, but subsequent processing can remove this N-terminal methionine so that the mature protein begins with a different amino acid.
+Subquestion 1.2: How do N-terminal methionine removal and the possibility of non-AUG start codons affect the literal truth of the statement that “all proteins start with methionine”?
+Subquestion 1.3: Considering the distinction between nascent polypeptide chains and mature proteins, and the occasional use of non-AUG start codons, is the statement “all proteins start with methionine” correct, and which option best reflects this?
+Answer for Subquestion 1.3: The statement is not strictly correct; many mature proteins no longer have methionine at their N-terminus and some begin with other residues due to non-AUG initiation, so the best answer is B (no).
+Response:
+Answer for Subquestion 1.2: Because the initiating methionine is frequently removed and some proteins start from non-AUG codons that encode a different first residue, the claim that “all proteins start with methionine” is an oversimplification and is false if we are referring to the final, functional protein sequence.
+
+Example2
+Question 2: Does the use of bDMARDs during pregnancy impact neonatal development?\nOptions:\nA. yes\nB. no
+Document 2.1: Biologic disease-modifying antirheumatic drugs (bDMARDs), such as tumor necrosis factor (TNF) inhibitors, are increasingly used to control inflammatory diseases in women of childbearing age. Observational cohort studies of pregnancies exposed to these agents have not shown a consistent increase in major congenital malformations, growth restriction, or global neurodevelopmental delay compared with disease-matched controls. Although some bDMARDs cross the placenta in late gestation and may cause transient neonatal immunosuppression, overall postnatal growth and developmental milestones are generally comparable to those of unexposed infants when maternal disease is well controlled.
+Document 2.2: Pre-mRNA splicing is the process by which introns are removed and exons are joined together to form mature messenger RNA. This reaction is carried out by the spliceosome, a large ribonucleoprotein complex containing small nuclear RNAs (snRNAs) and proteins. Accurate splicing is essential for generating functional proteins from many eukaryotic genes.
+Subquestion 2.1: What are bDMARDs, and why might women with inflammatory rheumatic diseases continue them during pregnancy?
+Answer for Subquestion 2.1: bDMARDs are biologic agents that target specific components of the immune system to control chronic inflammatory diseases; women may continue them during pregnancy to maintain disease remission, which itself is important for favorable maternal and fetal outcomes.
+Subquestion 2.2: Based on Document 2.1, what do current observational data suggest about congenital malformations, growth, and overall neurodevelopmental outcomes in infants exposed in utero to bDMARDs?
+Answer for Subquestion 2.2: Available cohorts suggest no consistent increase in major congenital malformations, impaired growth, or global neurodevelopmental delay in bDMARD-exposed infants compared with appropriately matched control groups.
+Subquestion 2.3: Taking into account disease control, transient neonatal immunologic effects, and the available cohort data, does bDMARD use during pregnancy appear to significantly impair neonatal development, and which option best reflects this?
+Response:
+Answer for Subquestion 2.3: Current evidence indicates that, when used appropriately to control maternal disease, bDMARDs do not significantly impair overall neonatal development; exposed infants generally achieve normal growth and developmental milestones, so the best answer is B (no).
+
+Example 3
+Question 3: Is Annexin V an apoptotic marker?\nOptions:\nA. yes\nB. no
+Subquestion 3.1: What membrane phospholipid does Annexin V bind to, and how does the distribution of this phospholipid change during early apoptosis?
+Subquestion 3.2: How is Annexin V staining used in flow cytometry or microscopy to distinguish early apoptotic cells from viable cells?
+Subquestion 3.3: In light of Annexin V’s binding properties and its use in cell death assays, is it considered an apoptotic marker, and which answer option best reflects this?
+Answer for Subquestion 3.3: Annexin V is not considered an apoptotic marker; it does not specifically indicate programmed cell death, so the correct answer would be B (no).
+Response:
+Answer for Subquestion 3.1: Annexin V binds with high affinity to phosphatidylserine, a phospholipid that is normally confined to the inner leaflet of the plasma membrane. During early apoptosis, phosphatidylserine becomes externalized to the outer leaflet, creating binding sites for Annexin V on the cell surface.
+Answer for Subquestion 3.3: Because Annexin V specifically labels cells that have externalized phosphatidylserine, it is widely used as a marker of early apoptosis; therefore, the correct answer is A (yes), and the previously stated answer identifying B as correct is wrong.
+
+Now it's your turn to handle.
+{context}
+Response:

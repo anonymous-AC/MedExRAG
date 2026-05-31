@@ -1,0 +1,35 @@
+You will receive an original question along with some additional information. The additional information may include analysis and a rewritten version of the original question, reference documents, sub-questions and their answers, and a reasoning process. Please note that the reference documents may be unrelated to the question. The rest of the additional information may also contain errors or be irrelevant.
+
+Your task is to write a summary of the additional information that is relevant to the original question and can help answer it.
+
+Your response must follow this format:
+{{"summary":"your summary"}}
+
+
+Here are two examples for your reference below.
+
+Example 1
+
+Question: Engagement of foetal head is with reference to :\nOptions:\nA. Biparietal diameter\nB. Bitemporal diameter\nC. Occipito frontal diameter\nD. Suboccipito frontal diameter\nAnswer:\nDocument 1: Obstentrics_Williams. FIGURE 22-10 Differentiating the fontanels by vaginal examination. he mechanism by which the biparietal diameter-the greatest transverse diameter in an occiput presentation-passes through the pelvic inlet is designated engagement. he fetal head may engage during the last few weeks of pregnancy or not until after labor commencement. In many multiparas and some nulliparas, the fetal head is freely movable above the pelvic inlet at labor onset. In this circumstance, the head is sometimes referred to as \"floating.\" A normal-sized head usually does not engage with its sagittal suture directed anteroposteriorly. Instead, as discussed, the fetal head usually enters the pelvic inlet either transversely or obliquely. Segel and coworkers (2012) analyzed labor in 5341 nulliparous women and found that fetal head engagement before labor onset did not afect vaginal delivery rates in either spontaneous or induced labor.\nDocument 2: Obstentrics_Williams. If the leading part of the fetal head is at 0 station or below, most often the fetal head has engaged-thus, the biparietal plane has passed through the pelvic inlet. f the head is unusualy moded or f caput succedaneum ormation is extensive, or both, engagement might not have taken place although the head appears to be at 0 station.
+
+Output for Example 1:
+
+{{"summary":"Engagement of the fetal head occurs when the biparietal diameter passes through the pelvic inlet. If the fetal head is at 0 station or below, it usually means the biparietal plane has engaged."}}
+
+
+
+Example 2
+Question: In spherical alloys as compared to lathe cut:\nOptions:\nA. Less condensing force is required\nB. More condensing force is required\nC. Both require same condensing force\nD. Manipulation is easy\nAnswer:\nStep by Step Reasoning:\nTo answer the question, let's first understand the key difference between spherical alloys and lathe-cut alloys. Spherical alloys are manufactured with a spherical shape, whereas lathe-cut alloys are created with a cylindrical shape.\n\n1. **Understanding the characteristics of spherical alloys**: Spherical alloys have a curved surface with a single radius of curvature. This geometry allows for easier packing and adaptation in the dental implant site, requiring less condensing force to achieve optimal adaptation.\n\n2. **Comparing to lathe-cut alloys**: Lathe-cut alloys have a cylindrical shape, which may not fit as smoothly into the dental implant site, requiring more condensing force to pack the material.\n\n3. **Considering the condensing force requirement**: Since spherical alloys are designed to fit more easily into the implant site, they would likely require less condensing force compared to lathe-cut alloys.\n\nTherefore, the correct answer is: \nA. Less condensing force is required.\n
+
+Output for Example 2:
+
+{{"summary":"Spherical alloys pack and adapt more easily than lathe-cut alloys because of their shape, so they require less condensing force."}}
+
+
+Now, please process the question and the additional information below based on the instructions above. 
+
+
+{content}
+
+Output:
+

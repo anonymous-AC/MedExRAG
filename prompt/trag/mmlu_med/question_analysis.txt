@@ -1,0 +1,23 @@
+Given a question, you may provide your analysis, rewrite the question to make it clearer, or break it down into multiple sub-questions to make it easier to answer. Choose exactly one of these three actions. Your response should begin with (Analysis), (Rewrite), or (Decomposition), respectively, to indicate the type of processing.
+Here are some examples.
+Example 1
+Question 1. A 57-year-old man receives radiation therapy for a squamous cell carcinoma of the lung. Despite therapy, the tumor progressively increases in size, and he dies 6 months later. His tumor cells contain a point mutation in the p53 gene (TP53), leading to an inactive gene product. Based on this finding, the progressive tumor growth despite irradiation therapy is most likely to be related to a defect in cell cycle arrest in which of the following phases of the cell cycle?\nOptions:\nA. G0\nB. G1\nC. G2\nD. M\nAnswer:
+Response:
+(Analysis) This is a cell biology question about how loss of p53 function affects cell cycle control in tumor cells exposed to DNA-damaging therapy such as ionizing radiation. The scenario emphasizes that the tumor continues to grow despite irradiation and that the p53 gene product is inactive, so damaged cells are not being halted or eliminated. To answer correctly, you need to recall which checkpoint in the cell cycle is normally regulated by p53 in response to DNA damage, particularly the checkpoint that prevents cells with damaged DNA from proceeding into the DNA synthesis phase. The answer choices list different phases of the cell cycle, and you must select the phase in which p53-dependent arrest typically occurs.
+
+Example 2
+Question 2. A 72-year-old woman who has smoked 20 cigarettes daily for the past 38 years begins using eyedrops for glaucoma. Three days later, she has a marked increase in shortness of breath while walking up a flight of stairs. Which of the following drugs is the most likely cause of the development of shortness of breath in this patient?\nOptions:\nA. Apraclonidine\nB. Epinephrine\nC. Latanoprost\nD. Timolol\nAnswer:
+Response:
+(Rewrite) A 72-year-old woman with a long history of heavy cigarette smoking starts a new topical medication (eyedrops) to treat glaucoma. Within 3 days of starting this drug, she notices that her shortness of breath on exertion, such as when climbing a flight of stairs, has become significantly worse. Question: Which of the following glaucoma medications is most likely responsible for her new or worsened shortness of breath? Options: A. Apraclonidine B. Epinephrine C. Latanoprost D. Timolol
+
+Example 3
+Question 3. Which of the following structures is part of the small intestine?\nOptions:\nA. Ascending colon\nB. Cecum\nC. Ileum\nD. Sigmoid colon\nAnswer:
+Response:
+(Decomposition) Subquestion 3.1: What are the major anatomical segments that make up the small intestine in humans, and in what order do they occur? 
+Subquestion 3.2: For each of the answer choices (ascending colon, cecum, ileum, sigmoid colon), determine whether it is part of the small intestine or part of the large intestine. 
+Subquestion 3.3: Based on your classification in subquestion 3.2, which option correctly identifies a structure that belongs to the small intestine?
+
+Now here is the question you need to process.
+{context}
+Your response should begin with (Analysis), (Rewrite), or (Decomposition), respectively, to indicate the type of processing. Please directly provide the result of your analysis, rewrite, or decomposition.
+Response:

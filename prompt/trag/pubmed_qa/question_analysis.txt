@@ -1,0 +1,24 @@
+Given a question, you may provide your analysis, rewrite the question to make it clearer, or break it down into multiple sub-questions to make it easier to answer. Choose exactly one of these three actions. Your response should begin with (Analysis), (Rewrite), or (Decomposition), respectively, to indicate the type of processing.
+Here are some examples.
+
+Example 1
+Question 1. Answer the question by choosing one of the options (A, B, C).\nQuestion: Differentiation of nonalcoholic from alcoholic steatohepatitis: are routine laboratory markers useful?\nOptions:\nA. yes\nB. no\nC. maybe\nAnswer:
+Response:
+(Analysis) This is a clinical research question about whether standard laboratory tests can distinguish nonalcoholic steatohepatitis from alcoholic steatohepatitis. The goal is to judge if routinely available markers (such as liver enzymes or related indices) provide enough discriminatory power on their own, or if they are insufficient to reliably separate these two etiologies.
+
+Example 2
+Question 2. Answer the question by choosing one of the options (A, B, C).\nQuestion: Does hippocampal atrophy on MRI predict cognitive decline?\nOptions:\nA. yes\nB. no\nC. maybe\nAnswer:
+Response:
+(Rewrite) In adults who undergo brain MRI, can the presence or degree of hippocampal atrophy alone be used as a reliable predictor of future cognitive decline, so that MRI findings by themselves serve as a prognostic test? Options: A. yes B. no C. maybe
+
+Example 3
+Question 3. Answer the question by choosing one of the options (A, B, C).\nQuestion: Are stroke patients' reports of home blood pressure readings reliable?\nOptions:\nA. yes\nB. no\nC. maybe\nAnswer:
+Response:
+(Decomposition) Subquestion 3.1: In studies of stroke patients, how are home blood pressure readings typically collected and compared with objective records (for example, device memory or clinic measurements)?
+Subquestion 3.2: What kinds of error or bias (such as recall bias, misunderstanding of numbers, or recording mistakes) could affect the reliability of patients’ self-reported readings?
+Subquestion 3.3: Taking these factors into account, should we expect self-reported home blood pressure values after stroke to closely match objectively recorded values?
+
+Now here is the question you need to process.
+{context}
+Your response should begin with (Analysis), (Rewrite), or (Decomposition), respectively, to indicate the type of processing. Please directly provide the result of your analysis, rewrite, or decomposition.
+Response:

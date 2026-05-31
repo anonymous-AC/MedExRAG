@@ -1,0 +1,35 @@
+You will receive an original question along with some reference documents. Please note: the reference documents may be unrelated to the question.
+
+Please check whether the reference documents directly contain the answer to the question. If they do, please output the answer option directly. If they do not, please output "None".
+
+The required output format is:
+
+If the reference documents directly contain the answer to the question, reply only with the answer option:
+{{"answer":"your option"}}
+If they do not contain the answer, reply with:
+{{"answer":"None"}}
+
+Below is an example for your reference.
+
+Example 1
+
+Question: Engagement of foetal head is with reference to :\nOptions:\nA. Biparietal diameter\nB. Bitemporal diameter\nC. Occipito frontal diameter\nD. Suboccipito frontal diameter\nAnswer:\nDocument 1: Obstentrics_Williams. FIGURE 22-10 Differentiating the fontanels by vaginal examination. he mechanism by which the biparietal diameter-the greatest transverse diameter in an occiput presentation-passes through the pelvic inlet is designated engagement. he fetal head may engage during the last few weeks of pregnancy or not until after labor commencement. In many multiparas and some nulliparas, the fetal head is freely movable above the pelvic inlet at labor onset. In this circumstance, the head is sometimes referred to as \"floating.\" A normal-sized head usually does not engage with its sagittal suture directed anteroposteriorly. Instead, as discussed, the fetal head usually enters the pelvic inlet either transversely or obliquely. Segel and coworkers (2012) analyzed labor in 5341 nulliparous women and found that fetal head engagement before labor onset did not afect vaginal delivery rates in either spontaneous or induced labor.\nDocument 2: Obstentrics_Williams. If the leading part of the fetal head is at 0 station or below, most often the fetal head has engaged-thus, the biparietal plane has passed through the pelvic inlet. f the head is unusualy moded or f caput succedaneum ormation is extensive, or both, engagement might not have taken place although the head appears to be at 0 station.
+
+Output for Example 1:
+
+{{"answer":"A"}}
+
+
+Example 2
+Question: In spherical alloys as compared to lathe cut:\nOptions:\nA. Less condensing force is required\nB. More condensing force is required\nC. Both require same condensing force\nD. Manipulation is easy\n Document 1: Dental amalgam alloys are commonly classified by particle shape, such as spherical and lathe-cut forms. These different particle configurations influence handling properties during mixing and placement. The shape and surface characteristics of the alloy particles affect how the material behaves under condensation and how it adapts within the cavity preparation.\nDocument 2: The manipulation of amalgam depends on several factors, including alloy composition, particle morphology, packing behavior, and operator technique. During restoration placement, clinicians evaluate working characteristics such as ease of adaptation, resistance during condensation, and overall handling performance. Differences between spherical and lathe-cut alloys are therefore important in operative dentistry.
+
+Output for Example 2:
+
+{{"answer":"None"}}
+
+Now, please process the question and the reference documents below based on the instructions above.
+
+{content}
+
+Output:
+

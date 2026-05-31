@@ -1,0 +1,41 @@
+# 这个不用了
+You will receive an original question along with some additional information. The additional information may include analysis and a rewritten version of the original question, reference documents, sub-questions and their answers, and a reasoning process. Please note: the reference documents may be unrelated to the question. The rest of the additional information may contain errors or may be irrelevant as well, so you must not assume it is correct by default.
+
+Your task is: **based only on the “additional information,”** and centered on the “original question,” extract related content that **helps understand and/or address** the question, including the following:
+
+## Medical entities and related content
+
+Identify and list medical entities from the additional information that are relevant to the original question, such as: diseases/diagnoses, symptoms/signs, medications and treatments, tests and lab indicators, etc.
+
+For each entity, extract the **related content** about that entity that appears in the additional information. “Related content” includes descriptions, context, attributes, treatments/management details, relationships to other medical entities, or other information that helps understand and/or address the original question.
+The extracted related content must come from the “additional information” only. 
+
+## Medical rules
+
+Extract medical rules or decision criteria that are relevant to the original question.
+
+## Output format
+
+{
+  "medical_entities": {
+    "medical_entity1": ["Related content item 1", "Related content item 2", "..."],
+    "medical_entity2": ["Related content item 1", "Related content item 2", "..."]
+    ...
+  },
+  "medical_rules": ["Medical rule 1", "Medical rule 2",...]
+}
+
+Here are three examples for your reference below.
+
+Example 1
+
+
+Question: Engagement of foetal head is with reference to :\nOptions:\nA. Biparietal diameter\nB. Bitemporal diameter\nC. Occipito frontal diameter\nD. Suboccipito frontal diameter\nAnswer:\nDocument 1: Obstentrics_Williams. FIGURE 22-10 Differentiating the fontanels by vaginal examination. he mechanism by which the biparietal diameter-the greatest transverse diameter in an occiput presentation-passes through the pelvic inlet is designated engagement. he fetal head may engage during the last few weeks of pregnancy or not until after labor commencement. In many multiparas and some nulliparas, the fetal head is freely movable above the pelvic inlet at labor onset. In this circumstance, the head is sometimes referred to as \"floating.\" A normal-sized head usually does not engage with its sagittal suture directed anteroposteriorly. Instead, as discussed, the fetal head usually enters the pelvic inlet either transversely or obliquely. Segel and coworkers (2012) analyzed labor in 5341 nulliparous women and found that fetal head engagement before labor onset did not afect vaginal delivery rates in either spontaneous or induced labor.\nDocument 2: Obstentrics_Williams. If the leading part of the fetal head is at 0 station or below, most often the fetal head has engaged-thus, the biparietal plane has passed through the pelvic inlet. f the head is unusualy moded or f caput succedaneum ormation is extensive, or both, engagement might not have taken place although the head appears to be at 0 station.
+
+
+
+
+
+
+
+

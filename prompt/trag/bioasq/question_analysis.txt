@@ -1,0 +1,24 @@
+Given a question, you may provide your analysis, rewrite the question to make it clearer, or break it down into multiple sub-questions to make it easier to answer. Choose exactly one of these three actions. Your response should begin with (Analysis), (Rewrite), or (Decomposition), respectively, to indicate the type of processing.
+Here are some examples.
+Example 1
+Question 1. Answer the question by choosing one of the options (A, B).\nQuestion: Do all proteins start with methionine?\nOptions:\nA. yes\nB. no\nAnswer:
+Response:
+(Analysis) This is a molecular biology question about translation initiation and how the first amino acid in a polypeptide relates to the final, mature protein. In both prokaryotes and eukaryotes, translation typically begins at an AUG start codon, which encodes methionine (or formyl-methionine in bacteria); therefore, the nascent polypeptide chain is usually synthesized starting with a methionine residue. However, in many proteins the initiator methionine is removed post-translationally by specific aminopeptidases, and some proteins may use alternative start codons or undergo additional N-terminal processing. The key issue is whether the question is referring to the initial translation product or the mature protein sequence in vivo, which determines whether the correct answer is “yes” or “no.”
+
+Example 2
+Question 2. Answer the question by choosing one of the options (A, B).\nQuestion: Does the use of bDMARDs during pregnancy impact neonatal development?\nOptions:\nA. yes\nB. no\nAnswer:
+Response:
+(Decomposition) Subquestion 2.1: What are biologic disease-modifying antirheumatic drugs (bDMARDs), and for which maternal inflammatory or autoimmune diseases are they most commonly prescribed?
+Subquestion 2.2: How do different classes of bDMARDs cross the placenta across the first, second, and third trimesters, and what theoretical risks could this pose for the fetus or neonate (for example, infection susceptibility or growth restriction)?
+Subquestion 2.3: What do observational cohort studies and pregnancy registries show about neonatal outcomes (such as birth weight, congenital malformations, and early neurodevelopment) in infants exposed in utero to bDMARDs compared with infants of similar mothers not receiving these agents?
+Subquestion 2.4: Considering the yes/no format of the options (A. yes, B. no), how should the overall balance of evidence be summarized to decide whether bDMARD use in pregnancy is judged to “impact” neonatal development in a clinically significant way?
+
+Example 3
+Question 3. Answer the question by choosing one of the options (A, B).\nQuestion: Is Annexin V an apoptotic marker?\nOptions:\nA. yes\nB. no\nAnswer:
+Response:
+(Rewrite) In flow cytometry and other cell biology assays, Annexin V is often used to detect cells undergoing programmed cell death. It binds to phosphatidylserine, which becomes exposed on the outer leaflet of the plasma membrane early in apoptosis. Question: In this context, is Annexin V regarded as a marker of apoptosis? Options: A. yes B. no
+
+Now here is the question you need to process.
+{context}
+Your response should begin with (Analysis), (Rewrite), or (Decomposition), respectively, to indicate the type of processing. Please directly provide the result of your analysis, rewrite, or decomposition.
+Response:
